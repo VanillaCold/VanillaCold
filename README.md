@@ -6,3 +6,7 @@ I've spent a <b>lot</b> of time modding Spore, from early meddling back in 2017 
 
 If you're interested in seeing demonstations of my Spore mods, I'd recommend checking my Youtube channel out, <a href="https://www.youtube.com/@vanillacoldspore">here.</a>  
 Alternatively, for descriptions on some of them, you can check out my Github Pages site <a href="https://vanillacold.github.io/">here.</a>
+
+
+No "Generative AI" (i.e LLMs or image generators) were used in the creation of any of my projects.  
+I may be stupid, yes. An idiot, even. But at least I don't rely on a chatbot to code for me.  
